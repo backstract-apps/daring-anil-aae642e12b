@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: daring-anil-aae642e12b-srv
+spec:
+  selector:
+    app: daring-anil-aae642e12b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
